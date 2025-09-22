@@ -1,0 +1,19 @@
+{
+  "manifest_version": 2,
+  "name": "Wallhaven Assistant",
+  "version": "1.0",
+  "description": "Open images in new tabs without switching, close current tab with right arrow key.",
+  "permissions": [
+    "tabs",
+    "activeTab"
+  ],
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.wallhaven.cc/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
